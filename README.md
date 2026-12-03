@@ -190,9 +190,6 @@ Test the main workflows before presenting or deploying the project:
 -   Logout and session protection.
 -   Responsive layout on desktop and mobile screen sizes.
 
-Record the actual result of each test. Do not mark a test as passed
-unless it has been performed.
-
 ## Future Improvements
 
 Possible future enhancements include:
@@ -204,15 +201,6 @@ Possible future enhancements include:
 -   Automated testing.
 -   Further responsive design improvements.
 
-## Author
-
-**Project:** DriveNow -- Vehicle Rental Management System\
-**Student Name:** \[Add your name\]\
-**Institution:** \[Add your institution\]\
-**Contact:** \[Add your contact or GitHub profile\]
 
 ------------------------------------------------------------------------
 
-*This README describes the project based on the features and local
-development setup documented for DriveNow. Update the setup instructions
-if your project configuration changes.*
